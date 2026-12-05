@@ -250,6 +250,7 @@
 
 <p align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-130F1F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akshitharsola.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshit-harsola-17b478216/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harsolaakshit@gmail.com)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-6243-5192)
