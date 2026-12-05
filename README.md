@@ -10,7 +10,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=764ba2&center=true&vCenter=true&width=750&lines=Data+Analyst+%7C+Power+Platform;ML+%26+Robotics;Computer+Vision+%26+Imitation+Learning;Robot+Learning+%7C+ROS2+%7C+LeRobot;3x+Published+Researcher" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=764ba2&center=true&vCenter=true&width=750&lines=Data+Analyst+%7C+Power+Platform;ML+%26+Robotics;Computer+Vision+%26+Imitation+Learning;Robot+Learning+%7C+ROS2+%7C+LeRobot;5x+Published+Researcher" alt="Typing SVG" />
 </p>
 
 <br/>
@@ -199,6 +199,8 @@
 
 | Year | Paper | Journal |
 |:--|:--|:--|
+| 2026 | Beyond Proxies: A Triple-Layered Authentication Framework For Real-Time Attendance Verification in Academic Settings | SSRN (Elsevier) |
+| 2025 | Applying Machine Learning Techniques to Estimate Post-Mortem Interval From Decomposition Stages | RAMSITA 2025, Atlantis Press |
 | Apr 2025 | Micro-Expression Recognition for Lie Detection Using Image Processing | Int. Journal of Science, Engineering & Technology |
 | Feb 2024 | Integrating Blockchain and 5G Technologies for Enhanced Edge Computing | Int. Journal of Recent Advances in Multidisciplinary Topics |
 | Jan 2024 | Utilizing AlphaFold Predictions to Understand Protein Function and Dynamics | Int. Research Journal of Modernization in Engineering Technology |
