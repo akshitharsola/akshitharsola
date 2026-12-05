@@ -22,7 +22,7 @@ lines_right = [
     ("OS:", "ML Engineer & Robotics"),
     ("Host:", "University of Galway, IE"),
     ("Kernel:", "ROS2 / LeRobot / PyTorch"),
-    ("Uptime:", "3x Published Researcher"),
+    ("Uptime:", "5x Published Researcher"),
     ("", ""),
     ("Languages.ML:", "PyTorch, TensorFlow, OpenCV"),
     ("Languages.Prog:", "Python, C++, Kotlin, Swift"),
